@@ -1,0 +1,13 @@
+.messenger-page {
+  height: 100%;
+  display: flex;
+  background: #f4f5f8;
+  &__sidebar {
+    @media (max-width: 992px) {
+      width: 100%;
+    }
+  }
+  &__chat-panel {
+    width: 100%;
+  }
+}

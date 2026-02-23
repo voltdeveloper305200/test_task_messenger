@@ -1,0 +1,52 @@
+.chat-panel__header {
+  border-bottom: 1px solid #e1e6ef;
+  background: #fff;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.chat-panel__back-button {
+  border: none;
+  background: #e8efff;
+  color: #2a62db;
+  border-radius: 8px;
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  cursor: pointer;
+}
+
+.chat-panel__back-icon {
+  width: 18px;
+  height: 18px;
+}
+
+.chat-panel__name-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.chat-panel__name {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.chat-panel__status {
+  margin: 0;
+  font-size: 13px;
+}
+
+.chat-panel__status--online {
+  color: #23c552;
+}
+
+.chat-panel__status--offline {
+  color: #9aa3b1;
+}

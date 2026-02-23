@@ -1,0 +1,57 @@
+.chat-panel__footer {
+  border-top: 1px solid #e1e6ef;
+  background: #fff;
+  padding: 12px 16px;
+  display: flex;
+  gap: 10px;
+  align-items: flex-end;
+}
+
+.chat-panel__input {
+  flex: 1;
+  position: relative;
+  border-radius: 10px;
+  border: 1px solid #d0d8e4;
+  padding: 10px 12px;
+  font: inherit;
+  min-height: 42px;
+  max-height: 180px;
+  overflow-y: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+  &:focus {
+    outline: none;
+    border-color: #b2b6be;
+  }
+  &.chat-panel__input--empty::before {
+    position: absolute;
+    top: 10px;
+    left: 12px;
+    content: attr(data-placeholder);
+    color: #9aa5b5;
+    pointer-events: none;
+  }
+}
+
+.chat-panel__send {
+  border: none;
+  background: #3f7bf7;
+  color: #fff;
+  border-radius: 10px;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  &:disabled {
+    background: #9fb8ee;
+    cursor: not-allowed;
+  }
+}
+
+.chat-panel__send-icon {
+  width: 24px;
+  height: 24px;
+}
